@@ -1,0 +1,11 @@
+name = "f1-sim-online"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[durable_objects.bindings]]
+name = "RACE_ROOM"
+class_name = "RaceRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RaceRoom"]
